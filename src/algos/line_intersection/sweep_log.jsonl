@@ -1,0 +1,23 @@
+{"type": "LEFT_ENDPOINT", "x": 49, "seg": "s4", "active": ["s4"]}
+{"type": "LEFT_ENDPOINT", "x": 138, "seg": "s1", "active": ["s4", "s1"]}
+{"type": "CHECK_NEIGHBORS", "x": 138, "seg1": "s1", "seg2": "s4", "active": ["s4", "s1"], "found": true}
+{"type": "FOUND_INTERSECTION", "x": 150.63193858613127, "y": 154.71473764130252, "seg1": "s1", "seg2": "s4"}
+{"type": "INTERSECTION", "x": 150.63193858613127, "y": 154.71473764130252, "seg1": "s1", "seg2": "s4", "active": ["s1", "s4"]}
+{"type": "LEFT_ENDPOINT", "x": 181, "seg": "s0", "active": ["s1", "s4", "s0"]}
+{"type": "CHECK_NEIGHBORS", "x": 181, "seg1": "s0", "seg2": "s4", "active": ["s1", "s4", "s0"], "found": true}
+{"type": "FOUND_INTERSECTION", "x": 186.47446424994993, "y": 132.0432605647907, "seg1": "s0", "seg2": "s4"}
+{"type": "INTERSECTION", "x": 186.47446424994993, "y": 132.0432605647907, "seg1": "s0", "seg2": "s4", "active": ["s1", "s0", "s4"]}
+{"type": "CHECK_NEIGHBORS", "x": 186.47446424994993, "seg1": "s0", "seg2": "s1", "active": ["s1", "s0", "s4"], "found": true}
+{"type": "FOUND_INTERSECTION", "x": 214.667526491913, "y": 178.61534439486894, "seg1": "s0", "seg2": "s1"}
+{"type": "LEFT_ENDPOINT", "x": 204, "seg": "s2", "active": ["s2", "s1", "s0", "s4"]}
+{"type": "CHECK_NEIGHBORS", "x": 204, "seg1": "s1", "seg2": "s2", "active": ["s2", "s1", "s0", "s4"], "found": false}
+{"type": "INTERSECTION", "x": 214.667526491913, "y": 178.61534439486894, "seg1": "s0", "seg2": "s1", "active": ["s2", "s0", "s1", "s4"]}
+{"type": "CHECK_NEIGHBORS", "x": 214.667526491913, "seg1": "s4", "seg2": "s1", "active": ["s2", "s0", "s1", "s4"], "found": false}
+{"type": "CHECK_NEIGHBORS", "x": 214.667526491913, "seg1": "s0", "seg2": "s2", "active": ["s2", "s0", "s1", "s4"], "found": false}
+{"type": "RIGHT_ENDPOINT", "x": 215, "seg": "s4", "active": ["s2", "s0", "s1"]}
+{"type": "RIGHT_ENDPOINT", "x": 280, "seg": "s1", "active": ["s2", "s0"]}
+{"type": "LEFT_ENDPOINT", "x": 284, "seg": "s3", "active": ["s2", "s0", "s3"]}
+{"type": "CHECK_NEIGHBORS", "x": 284, "seg1": "s3", "seg2": "s0", "active": ["s2", "s0", "s3"], "found": false}
+{"type": "RIGHT_ENDPOINT", "x": 319, "seg": "s3", "active": ["s2", "s0"]}
+{"type": "RIGHT_ENDPOINT", "x": 320, "seg": "s2", "active": ["s0"]}
+{"type": "RIGHT_ENDPOINT", "x": 339, "seg": "s0", "active": []}
